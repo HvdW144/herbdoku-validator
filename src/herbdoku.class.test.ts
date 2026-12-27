@@ -1,3 +1,4 @@
+import { jest } from "@jest/globals";
 import { ConcreteHerbdoku as Herbdoku } from "../src/herbdoku.class";
 import type { KropkiDot } from "../src/validators/kropki-validator/kropkiDot.interface";
 import type { Thermometer } from "../src/validators/thermo-validator/thermometer.interface";
