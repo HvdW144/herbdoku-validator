@@ -20,7 +20,7 @@
     // "sourceMap": true,
 
     /* If NOT transpiling with TypeScript: */
-    "moduleResolution": "Node",
+    "moduleResolution": "Bundler",
     "module": "ESNext",
     "noEmit": true,
 
