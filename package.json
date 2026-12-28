@@ -8,12 +8,12 @@
   "module": "dist/index.mjs",
   "types": "dist/index.d.ts",
   "scripts": {
-    "build": "tsup",
+    "build": "tsc --noEmit && tsup",
     "lint": "eslint \"{src,test}/**/*\" --fix",
     "lint:nofix": "eslint",
-    "test": "node --experimental-vm-modules ./node_modules/jest/bin/jest.js",
-    "test:watch": "npm test -- --watchAll",
-    "test:cov": "npm test -- --coverage"
+    "test": "tsc --noEmit && node --experimental-vm-modules ./node_modules/jest/bin/jest.js",
+    "test:watch": "tsc --noEmit && npm test -- --watchAll",
+    "test:cov": "tsc --noEmit && npm test -- --coverage"
   },
   "directories": {
     "test": "test"
